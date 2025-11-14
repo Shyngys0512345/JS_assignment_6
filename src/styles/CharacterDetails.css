@@ -50,8 +50,8 @@
 
 .details-grid {
   display: flex;
-  flex-direction: column; /* vertical stack */
-  gap: 12px; /* spacing between each detail */
+  flex-direction: column; 
+  gap: 12px; 
   text-align: left;
 }
 

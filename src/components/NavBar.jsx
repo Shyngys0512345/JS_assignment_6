@@ -1,14 +1,14 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import "../styles/NavBar.css";
 
 const NavBar = () => {
   return (
     <nav className="navbar">
-      <Link to="/">Home</Link>
-      <Link to="/about">About</Link>
-      <Link to="/items">Characters</Link>
-      <Link to="/login">Login</Link>
+      <NavLink to="/" className={({ isActive }) => isActive ? "active-link" : ""}>Home</NavLink>
+      <NavLink to="/about" className={({ isActive }) => isActive ? "active-link" : ""}>About</NavLink>
+      <NavLink to="/items" className={({ isActive }) => isActive ? "active-link" : ""}>Characters</NavLink>
+      <NavLink to="/login" className={({ isActive }) => isActive ? "active-link" : ""}>Login</NavLink>
     </nav>
   );
 };
